@@ -80,7 +80,7 @@ export default function Footer() {
         <div className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-[var(--line)] pt-6 text-xs text-[var(--ink-3)] sm:flex-row sm:items-center">
           <p>© {new Date().getFullYear()} $1 Orange (Plus) · Orange, NJ</p>
           <p>
-            Built by{" "}
+            built{" "}
             <a
               href="https://bysemaj.com"
               target="_blank"
